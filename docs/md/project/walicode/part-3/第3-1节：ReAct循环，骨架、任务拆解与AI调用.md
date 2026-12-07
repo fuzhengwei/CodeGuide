@@ -7,11 +7,9 @@ pay: https://t.zsxq.com/Mocnd
 
 作者：小傅哥
 <br/>博客：[https://bugstack.cn](https://bugstack.cn)
-<br/>项目：[https://t.zsxq.com/COMTM](https://t.zsxq.com/COMTM)
+<br/>项目：[https://t.zsxq.com/c9KxX](https://t.zsxq.com/c9KxX)
 
 > 沉淀、分享、成长，让自己和他人都能有所知有所获！😄
-
-大家好，我是技术UP主小傅哥。
 
 大家好，我是技术UP主小傅哥。
 

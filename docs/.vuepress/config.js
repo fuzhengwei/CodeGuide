@@ -2641,6 +2641,15 @@ function getBarWaLiCode() {
                 "part-2/第2-2节：动态模型配置切换.md",
             ]
         },
+        {
+            title: "3阶段 - ReAct",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "part-3/第3-1节：ReAct循环，骨架、任务拆解与AI调用.md",
+                "part-3/第3-2节：工具执行与循环决策.md",
+            ]
+        },
     ]
 }
 
@@ -2851,6 +2860,14 @@ function getBarDeepseekHarnessJava() {
                 "part-2/第2-2节：最小对话HTTP入口.md",
                 "part-2/第2-3节：最小SSE流式对话.md",
                 "part-2/第2-4节：适配器与协议路由工厂.md",
+            ]
+        },
+        {
+            title: "3阶段 - ReAct",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "part-3/第3-1节：Agent契约与ReactLoopAgent驱动骨架.md",
             ]
         },
     ]
