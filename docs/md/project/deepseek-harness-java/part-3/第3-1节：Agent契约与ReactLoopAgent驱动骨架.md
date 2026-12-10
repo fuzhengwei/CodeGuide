@@ -30,7 +30,7 @@ pay: https://t.zsxq.com/jGw6K
 Anthropic 那个最先做出 Claude Code 一下掀翻 GPT 的死鬼，说；Agent 的开发就是简单的可组合的模式，for 循环调用工具。搞的花里胡哨的（那些做编排的）其实都失败了。
 
 <div align="center">
-	<img src="./images/dsh-java-3-1-1.png" width="850px"/>
+	<img src="https://bugstack.cn/images/article/project/deepseek-harness-java/dsh-java-3-1-1.png" width="850px"/>
 </div>
 
 > 出处；https://www.anthropic.com/research/building-effective-agents

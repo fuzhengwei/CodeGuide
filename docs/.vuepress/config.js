@@ -424,6 +424,10 @@ module.exports = {
                             {
                                 text: '业务类型', items: [
                                     {
+                                        text: '商城通用框架（大麦商城）',
+                                        link: '/md/project/xfg-sdd-framework/xfg-sdd-framework.md'
+                                    },
+                                    {
                                         text: '拼团交易平台系统',
                                         link: '/md/project/group-buy-market/group-buy-market.md'
                                     },
@@ -628,6 +632,7 @@ module.exports = {
                     "/md/project/big-market/": getBarBigMarket(),
                     "/md/project/s-pay-mall/": getBarSPayMall(),
                     "/md/project/group-buy-market/": getBarGroupBuyMarket(),
+                    "/md/project/xfg-sdd-framework/": getBarXfgSDDFramework(),
                     "/md/project/ai-knowledge/": getBarAiRagKnowledge(),
                     "/md/project/ai-agent-scaffold/": getBarAIAgentScaffold(),
                     "/md/project/walissh/": getBarWaLiSSH(),
@@ -3148,6 +3153,27 @@ function getBarGroupBuyMarket() {
                 "promotion/group-buy-market-v7.md",
             ]
         }
+    ]
+}
+
+function getBarXfgSDDFramework() {
+    return [
+        {
+            title: "介绍",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "xfg-sdd-framework.md",
+            ]
+        },
+        {
+            title: "二开场景",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "part-1/big-mall.md",
+            ]
+        },
     ]
 }
 
