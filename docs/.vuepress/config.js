@@ -2873,6 +2873,7 @@ function getBarDeepseekHarnessJava() {
             sidebarDepth: 0,
             children: [
                 "part-3/第3-1节：Agent契约与ReactLoopAgent驱动骨架.md",
+                "part-3/第3-2节：工具调用与结果回填.md",
             ]
         },
     ]
