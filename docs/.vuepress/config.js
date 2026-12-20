@@ -2647,12 +2647,21 @@ function getBarWaLiCode() {
             ]
         },
         {
-            title: "3阶段 - ReAct",
+            title: "3阶段 - 循环处理",
             collapsable: false,
             sidebarDepth: 0,
             children: [
                 "part-3/第3-1节：ReAct循环，骨架、任务拆解与AI调用.md",
                 "part-3/第3-2节：工具执行与循环决策.md",
+                "part-3/第3-3节：执行记录表和预算控制.md",
+            ]
+        },
+        {
+            title: "4阶段 - 工具执行",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "part-4/第4-1节：本地命令执行器，执行、分发与路径守卫.md",
             ]
         },
     ]
@@ -2836,6 +2845,7 @@ function getBarDeepseekHarnessJava() {
                 "deepseek-harness-java.md",
                 "dsh-java-desktop.md",
                 "dsh-java-plugin.md",
+                "dsh-java-im.md",
             ]
         },
         {
@@ -2874,6 +2884,7 @@ function getBarDeepseekHarnessJava() {
             children: [
                 "part-3/第3-1节：Agent契约与ReactLoopAgent驱动骨架.md",
                 "part-3/第3-2节：工具调用与结果回填.md",
+                "part-3/第3-3节：循环控制与事件流.md",
             ]
         },
     ]
