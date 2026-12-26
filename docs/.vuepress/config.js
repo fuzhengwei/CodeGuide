@@ -2662,6 +2662,7 @@ function getBarWaLiCode() {
             sidebarDepth: 0,
             children: [
                 "part-4/第4-1节：本地命令执行器，执行、分发与路径守卫.md",
+                "part-4/第4-2节：代码补丁与自动验证，备份、审批回滚与验证兜底.md",
             ]
         },
     ]
