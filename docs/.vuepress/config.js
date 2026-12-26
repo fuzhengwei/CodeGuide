@@ -522,11 +522,11 @@ module.exports = {
                                     },
                                     {
                                         text: '‍💻WaLiOffice，轻办公服务（仿豆包）',
-                                        link: 'https://walicode.xiaofuge.cn/'
+                                        link: 'https://walioffice.xiaofuge.cn/'
                                     },
                                     {
                                         text: '🐴DSH Java Desktop，AI Buddy 产品',
-                                        link: 'https://walicode.xiaofuge.cn/'
+                                        link: 'https://dsh-java.xiaofuge.cn/'
                                     },
                                 ]
                             },
@@ -2885,6 +2885,7 @@ function getBarDeepseekHarnessJava() {
                 "part-3/第3-1节：Agent契约与ReactLoopAgent驱动骨架.md",
                 "part-3/第3-2节：工具调用与结果回填.md",
                 "part-3/第3-3节：循环控制与事件流.md",
+                "part-3/第3-4节：系统提示词分段装配与会话压缩.md",
             ]
         },
     ]
