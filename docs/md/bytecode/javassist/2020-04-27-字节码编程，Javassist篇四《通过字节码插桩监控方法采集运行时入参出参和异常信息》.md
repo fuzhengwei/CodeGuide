@@ -89,7 +89,7 @@ MethodInfo methodInfo = ctMethod.getMethodInfo();
 boolean isStatic = (methodInfo.getAccessFlags() & AccessFlag.STATIC) != 0;
 ```
 
-通过 `methodInfo.getAccessFlags()` 获取方法的标识，之后通过 *与运算*，`AccessFlag.STATIC`，判断方法是否为静态方法。因为静态方法会*影响*后续的参数名称获取，静态方法第一个参数是 `this` ，需要排除。
+通过 `methodInfo.getAccessFlags()` 获取方法的标识，之后通过 *与运算*，`AccessFlag.STATIC`，判断方法是否为静态方法。因为非静态方法会*影响*后续的参数名称获取，非静态方法第一个参数是 `this` ，需要排除。
 
 #### 1.5 方法：入参信息{名称和类型}
 
