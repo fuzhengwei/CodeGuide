@@ -55,7 +55,7 @@ lock: no
 加入星球，你可以获得已经在这条路上摸爬滚打多年的架构师，为你提供的如下服务。
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/zsxq/zsxq-241007-02.png" width="650px">
+    <img src="https://bugstack.cn/images/article/project/ai-agent-scaffold/part-1/1-1/images/ai-agent-scaffold-1-1-10.png" width="650px">
 </div>
 
 这是一整套的实战项目学习进阶路线，从小白到大佬，全程视频手把手带着从0到1，一步步完成项目的设计、开发和上线。在整套内容学习过程中，小傅哥为你提供了非常好的技术交流社群，及时解决学习问题。还包括调试你的问题代码，带你快速🔜出坑！

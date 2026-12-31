@@ -405,6 +405,7 @@ flowchart TB
     F --> I["执行完成<br/>聚合 agent-run：轨迹 / 模型 / token 用量 / 耗时"]
     I --> J["落库一条 AGENT 消息<br/>SSE message 广播 + 侧边栏 list-changed"]
 ```
+</div>
 
 几个值得一提的细节：
 
