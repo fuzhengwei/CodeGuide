@@ -72,42 +72,97 @@ lock: no
 
 #### 1.1 课程资源
 
-**课程链接**：- 整个课程路线参考【课程日历图📅】，对应的资源链接汇总如下；
+**课程链接**：- 整个课程路线参考【课程日历图📅】，对应的资源链接汇总如下（已覆盖最新 AI 项目）：
 
-- 创新项目（AI）
-  - 【3星】[(1.20w) AI MCP Gateway 网关服务系统](https://bugstack.cn/md/project/ai-mcp-gateway/ai-mcp-gateway.html)
-  - 【3星】[(1.87w) Deepseek RAG、MCP、Agent 智能体](https://t.zsxq.com/Zq7hV)
-  - 【2星】[(0.11w) OpenAI 代码自动评审组件](https://t.zsxq.com/gYEVX)
-  - 【3星】[(0.77w) OpenAi(ChatGPT\ChatGLM) 微服务应用体系构建](https://t.zsxq.com/19aSkDvYB)
-  - 【1星】[(0.12w) ChatGPT AI问答助手](https://t.zsxq.com/zGj7F)
-  
+- 入门学习（AI）
+  - 【2星】(0.15w) [八股 - AI Agent Guide 通识教程](https://bugstack.cn/md/zsxq/project/ai-agent-guide.html) - 21 章可视化教程，含 Web 版 + 小程序版
+  - 【2星】(0.34w) [案例 - ToyAgent，用 26 个接口类讲清楚智能体](https://bugstack.cn/md/zsxq/project/toy-agent.html) - 26 个场景案例，理解一个 Agent 是如何实现的
+  - 【2星】(0.62w) [应用 - ToyHarness 马具工程，一套可视化智能体](https://bugstack.cn/md/zsxq/project/toy-harness.html) - 基于 26 个案例的综合应用，可视化查看 Agent 运行与上下文压缩
+
+- 进阶学习（AI）
+  - 【3星】[AI MCP Gateway 网关服务系统](https://bugstack.cn/md/zsxq/project/ai-mcp-gateway.html) - MCP 协议分析与网关服务
+  - 【3星】(1.87w) [AI Agent 拖拉拽 + 动态配置（RAG、MCP、Prompt）](https://bugstack.cn/md/zsxq/project/ai-knowledge.html)
+  - 【3星】[AI Agent 脚手架 + 场景应用](https://bugstack.cn/md/zsxq/project/ai-agent-scaffold.html) - Spring AI、LangChain4j + Google ADK，含 ai+draw.io、MobileOpenClaw
+  - 【4星】[WaLiCode - AI Coding/DevOps 可持续交付助手](https://bugstack.cn/md/zsxq/project/walicode.html) - AI IDE 教学版，Spring AI + Google ADK + Tauri
+  - 【3星】[WaLiSSH - AI Shell 智能终端](https://bugstack.cn/md/zsxq/project/walissh.html) - AI 运维智能终端
+  - 【4星】[Java + DDD，1:1 复刻 Deepseek Harness 项目](https://bugstack.cn/md/zsxq/project/deepseek-harness-java.html) - Agent 运行时基座，插件化、二开能力好
+  - 【2星】(0.11w) [OpenAI 代码自动评审组件](https://bugstack.cn/md/zsxq/project/openai-code-review.html)
+  - 【3星】(0.77w) [OpenAI 大模型应用服务体系构建](https://bugstack.cn/md/zsxq/project/chatgpt.html)
+  - 【1星】(0.12w) [ChatGPT AI 问答助手](https://bugstack.cn/md/zsxq/project/chatbot-api.html)
+  - 【2星】[OpenAI SDK 组件项目](https://bugstack.cn/md/zsxq/project/openai-sdk-java.html)
+
+- 零编码区（VibeCoding）
+  - 【2星】[AI 新范式（0 编码）：开发 + 运维（部署、压测、调优）](https://bugstack.cn/md/zsxq/project/ai-new-paradigm.html)
+  - 【3星】[WaLiAPI - AI LLM LocalGateway 本地网关系统](https://bugstack.cn/md/zsxq/project/waliapi.html) - 渠道分发、日志审计、RAG 知识库、LLM-Wiki
+  - 【3星】[WaLiOffice - 在线办公系统](https://bugstack.cn/md/zsxq/project/walioffice.html) - Word、PPT、Excel、draw.io、图像、视频
+
 - 业务项目
-  - 【3星】[(1.15w) 拼团交易平台系统 - 微服务&分布式](https://t.zsxq.com/3X9GA)
-  - 【2星】[(0.6w) 小型支付商城系统 - 双架构开发（带小白入门）](https://t.zsxq.com/BDFJJ)
-  - 【4星】[(1.41w) 大营销平台系统 - 微服务&分布式](https://t.zsxq.com/199mpn9Lt)
-  - 【4星】[(1.28w) Lottery DDD分布式抽奖系统](https://t.zsxq.com/qrUSd)
-  - 【2星】[(0.78w) IM实战(Netty+JavaFx)：仿桌面版微信聊天](https://t.zsxq.com/NcPgw)
+  - 【3星】[SDD Framework - AI Spec + DDD 通用业务项目（大麦商城）](https://bugstack.cn/md/zsxq/project/xfg-sdd-framework.html) - 含 AI 智能客服，适合二开
+  - 【3星】(1.15w) [拼团交易平台系统 - 微服务&分布式](https://bugstack.cn/md/zsxq/project/group-buy-market.html)
+  - 【2星】(0.6w) [小型支付电商系统 - 双架构开发（带小白入门）](https://bugstack.cn/md/zsxq/project/s-pay-mall.html)
+  - 【4星】(1.41w) [大营销平台系统 - 微服务&分布式](https://bugstack.cn/md/zsxq/project/big-market.html)
+  - 【4星】(1.28w) [Lottery 分布式抽奖系统 - DDD 四层架构](https://bugstack.cn/md/zsxq/project/lottery.html)
+  - 【2星】(0.78w) [IM 实战（Netty + JavaFx）：仿桌面版微信聊天](https://bugstack.cn/md/zsxq/project/im.html)
 
 - 组件项目
-  - 【3星】[(0.21w)本地任务消息组件](https://bugstack.cn/md/zsxq/project/local-task-message.html)
-  - 【3星】[(0.36w) 通用技术组件 - 🔧扳手工程](https://bugstack.cn/md/zsxq/project/xfg-wrench.html)
-  - 【2星】[(0.23w) BCP透视业务流程 - 监控系统](https://t.zsxq.com/CVzpL)
-  - 【2星】[(0.15w) 动态线程池组件](https://t.zsxq.com/nSebo)
-  - 【2星】[(0.31w) 支付SDK设计和开发](https://t.zsxq.com/19WqNkhr2)
-  - 【5星】[(0.78w) API网关：中间件设计和实践](https://t.zsxq.com/xIe9E)
-  - 【3星】[(0.38w) SpringBoot 中间件设计和开发](https://t.zsxq.com/LZ82D)
-  - 【2星】[(0.39w) IDEA Plugin 插件开发](https://t.zsxq.com/VMaSW)
+  - 【3星】(0.21w) [本地任务消息组件](https://bugstack.cn/md/zsxq/project/local-task-message.html)
+  - 【3星】(0.36w) [通用技术组件 - 🔧扳手工程](https://bugstack.cn/md/zsxq/project/xfg-wrench.html)
+  - 【2星】(0.23w) [透视业务流程 - 监控系统](https://bugstack.cn/md/zsxq/project/business-behavior-monitor.html)
+  - 【2星】(0.15w) [动态线程池组件](https://bugstack.cn/md/zsxq/project/dynamic-thread-pool.html)
+  - 【2星】(0.31w) [支付 SDK 设计和开发](https://bugstack.cn/md/zsxq/project/ltzf-sdk-java.html)
+  - 【5星】(0.78w) [API网关：中间件设计和实践](https://bugstack.cn/md/zsxq/project/api-gateway.html)
+  - 【3星】(0.38w) [SpringBoot 中间件设计和开发](https://bugstack.cn/md/zsxq/project/springboot-starter.html)
+  - 【2星】(0.39w) [IDEA Plugin 插件开发](https://bugstack.cn/md/zsxq/project/idea-plugin.html)
+
+- 自学项目
+  - 【2星】[吉祥外卖系统 PLUS 版](https://bugstack.cn/md/zsxq/project/lucky-tackout.html) - 用户端、商家端、配送端、运营端完整外卖生态
+  - 【2星】[钓鱼佬 - 网页游戏项目](https://bugstack.cn/md/zsxq/project/xfg-fish-pond.html) - SpringBoot + Redis，Java / Python 双版本
 
 - 其他项目（源码 + 基础）
-
-  - 【5星】[(1.06w) 手写Mybatis：渐进式源码实践](https://t.zsxq.com/xMQ6W)
+  - 【5星】(1.06w) [手写Mybatis：渐进式源码实践](https://t.zsxq.com/xMQ6W)
   - 【3星】[分布式技术栈基础教程](https://t.zsxq.com/Hl0W4)
 
-#### 1.2 课程收获
+#### 1.2 AI 学习路线（重点推荐）
+
+> 下面这条路线，是小傅哥结合当下 AI 岗位诉求和伙伴们学习反馈整理出来的：**从通识八股 → 案例 → 应用 → 进阶项目**，分两个阶段循序渐进。无论你是想入门 AI、转岗 AI Agent 应用开发，还是想给简历加一个硬核 AI 项目，都可以照着走。
+
+**第 1 阶段：通识入门（先建立认知，再动手实践）**
+
+- **八股**；【2星】(0.15w) [八股 - AI Agent Guide 通识教程](https://bugstack.cn/md/zsxq/project/ai-agent-guide.html)（有小程序版本）—— 日常刷，补充基础概念。21 章可视化教程 + 130+ 道面试题，手机端还能语音听课、背题。
+- **案例**；【2星】(0.34w) [案例 - 一套 ToyAgent，26 个案例“玩会”智能体！](https://bugstack.cn/md/zsxq/project/toy-agent.html) —— 26 个小案例（公开课），一个接口类讲透一个知识点，可以让你理解一个 Agent 是如何实现的。
+- **应用**；【2星】(0.62w) [应用 - ToyHarness 可视化运行马具工程（综合 26 个案例）](https://bugstack.cn/md/zsxq/project/toy-harness.html) —— 基于 26 个案例做了一款可视化的 Harness 工程，对话过程中可以看到 Agent 运行和上下文压缩，非常适合入门学习。里面还提供了 135 页《AI Agent 开发指南》PDF，帮你积累更根本的知识。
+
+<div align="center">
+    <img src="https://bugstack.cn/images/article/ai/toyharness-02.png" width="900px">
+    <br/>
+    <div style="font-size: 9px;">ToyHarness 运行界面：左侧会话、中间 Agent 执行对话、右侧执行时序与上下文管理——执行全程可见</div>
+    <br/>
+</div>
+
+**第 2 阶段：项目实战（按路线选择，配合其他 AI 项目）**
+
+- **路线 1：AI 办公场景**
+  学完 [AI Agent 脚手架 + 场景应用](https://bugstack.cn/md/zsxq/project/ai-agent-scaffold.html)（第 1、2、3 部分）后，做 [WaLiOffice](https://bugstack.cn/md/zsxq/project/walioffice.html)；把 WaLiOffice 的办公能力，对接到脚手架第 4 部分的 **ai + draw.io**，做出一套完整的办公场景智能体。
+- **路线 2：AI Coding / DevOps 场景**
+  学 [AI Agent 脚手架 + 场景应用](https://bugstack.cn/md/zsxq/project/ai-agent-scaffold.html)（第 1、2 部分）+ [WaLiSSH](https://bugstack.cn/md/zsxq/project/walissh.html) / [WaLiCode](https://bugstack.cn/md/zsxq/project/walicode.html)；时间充足的话，可以差异化地做 [AI MCP Gateway](https://bugstack.cn/md/zsxq/project/ai-mcp-gateway.html)、[WaLiAPI](https://bugstack.cn/md/zsxq/project/waliapi.html)（LLM 网关、RAG 知识库、LLM-Wiki）。
+- **路线 3：Agent 运行时与二开**
+  直接学 [Java + DDD，1:1 复刻 Deepseek Harness 项目](https://bugstack.cn/md/zsxq/project/deepseek-harness-java.html)，难度大一些，但二开能力很好，适合基于它做一款自己的 AI Agent 服务。
+- **配合内容**：以上路线之外，还可以按需选择其他 AI 类内容来配合上面的项目。比如 [SDD Framework - 大麦商城](https://bugstack.cn/md/zsxq/project/xfg-sdd-framework.html)（AI Spec + DDD，包含 AI 智能客服）、[AI Agent 拖拉拽 + 动态配置](https://bugstack.cn/md/zsxq/project/ai-knowledge.html)、[OpenAI 代码自动评审](https://bugstack.cn/md/zsxq/project/openai-code-review.html)、[OpenAI 大模型应用服务体系构建](https://bugstack.cn/md/zsxq/project/chatgpt.html) 等，都能和上面的项目组合出完整的业务场景。
+
+<div align="center">
+    <img src="https://bugstack.cn/images/article/project/deepseek-harness-java/dsh-java-im-01.png" width="900px">
+    <br/>
+    <div style="font-size: 9px;">DSH Java 协同办公能力，学习项目后可以结合自己的场景做二开。这个项目是非常适合的。</div>
+    <br/>
+</div>
+
+> 学习建议：不必一次全学。先用第 1 阶段把认知打牢，再根据求职方向选一条第 2 阶段路线做深，最后用配合项目补齐场景、丰富简历。
+
+#### 1.3 课程收获
 
 1. 熟练掌握 Spring、SpringBoot、MyBatis 等开发框架技术，并对其使用源码所提供的接口、类、SPI标准开发各类组件，有一定的设计思路和落地能力。
 2. 熟练使用 RPC（Dubbo）、MQ（RabbitMQ、Kafka）、Redis、分库分表、XXL-JOB、Zookeeper、等分布式技术栈，在各个场景的运用。
-3. 深入积累 Spring AI、AI SDK、AI 应用、RAG、MCP、Agent 开发技能和实际项目运用能力
+3. 深入积累 Spring AI、LangChain4j、Google ADK、AI SDK、AI 应用、RAG、MCP、Skills、Agent Harness、LLM 网关等 AI 技能和实际项目运用能力。
 4. 深度了解 MVC、DDD 架构知识，和框架搭建技巧以及微服务设计思想。
 5. 熟练使用设计模式、设计原则，对各类场景的方案设计和落地能力，深度提高自身编码思维和开发技术能力。
 6. 熟练运用 Docker、Portainer 等Dev-Ops手段，部署和运维 Nginx、Skywalking、Otter、Canal、ELK 等技术框架。

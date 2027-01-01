@@ -2005,10 +2005,22 @@ function getBarZSXQ() {
             ]
         },
         {
-            title: "创新项目（AI）",
+            title: "入门学习（AI）",
             collapsable: false,
             sidebarDepth: 0,
             children: [
+                "project/ai-agent-guide.md",
+                "project/toy-agent.md",
+                "project/toy-harness.md",
+            ]
+        },
+        {
+            title: "进阶学习（AI）",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "project/deepseek-harness-java.md",
+                "project/walicode.md",
                 "project/walissh.md",
                 "project/ai-mcp-gateway.md",
                 "project/ai-agent-scaffold.md",
@@ -2020,10 +2032,21 @@ function getBarZSXQ() {
             ]
         },
         {
+            title: "零编码区（VibeCoding）",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "project/ai-new-paradigm.md",
+                "project/waliapi.md",
+                "project/walioffice.md",
+            ]
+        },
+        {
             title: "业务项目",
             collapsable: false,
             sidebarDepth: 0,
             children: [
+                "project/xfg-sdd-framework.md",
                 "project/group-buy-market.md",
                 "project/s-pay-mall.md",
                 "project/big-market.md",
@@ -2043,7 +2066,16 @@ function getBarZSXQ() {
                 "project/ltzf-sdk-java.md",
                 "project/api-gateway.md",
                 "project/springboot-starter.md",
-                "booklet/idea-plugin.md",
+                "project/idea-plugin.md",
+            ]
+        },
+        {
+            title: "自学项目",
+            collapsable: false,
+            sidebarDepth: 0,
+            children: [
+                "project/lucky-tackout.md",
+                "project/xfg-fish-pond.md",
             ]
         },
         {
@@ -2055,6 +2087,7 @@ function getBarZSXQ() {
                 "booklet/bytecode.md",
                 "booklet/java-design.md",
                 "booklet/data-structures.md",
+                "booklet/idea-plugin.md",
             ]
         },
         {
